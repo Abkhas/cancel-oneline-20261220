@@ -3,8 +3,9 @@
 import os
 
 LINE = (
-    "I'm so sorry, I can't tonight \u2014 I've been dressed and ready for an hour, "
-    "and somehow that used up all the going-out I had. Tomorrow, my treat, no negotiation."
+    "so sorry, can't tonight \u2014 got fully dressed at 6:10, sat down 'for one minute', "
+    "and it's 7:04 and I'm still in my coat holding my keys like a valet for nobody. "
+    "tomorrow, my treat?"
 )
 
 
